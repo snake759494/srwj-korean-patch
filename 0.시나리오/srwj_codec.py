@@ -149,7 +149,11 @@ def pair_quotes(s: str) -> str:
     무조건 닫는 따옴표(’ ”)로 바꿔서 여는 자리에도 닫는 글자가 찍혔다.
     """
     out, open_s, open_d = [], False, False
-    for c in s:
+    for i, c in enumerate(s):
+        # 낱말 가운데의 ' 는 아포스트로피(Ma'am, don't) — 따옴표로 세지 않는다
+        if c == "'" and 0 < i < len(s)-1 and s[i-1].isalnum() and s[i+1].isalnum():
+            out.append(_Q_CLOSE_S)
+            continue
         if c in ("'", _Q_OPEN_S, _Q_CLOSE_S):
             out.append(_Q_OPEN_S if not open_s else _Q_CLOSE_S)
             open_s = not open_s
