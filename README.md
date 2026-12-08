@@ -6,7 +6,12 @@
 > 열리지 않으며, 제보 33건의 처리 내역은 [docs/ISSUES_ARCHIVE.md](docs/ISSUES_ARCHIVE.md) 에
 > 정리해 두었습니다. 최신 패치는 이 저장소의 [Releases](https://github.com/snake759494/srwj-korean-patch/releases) 에서 받으세요.
 >
-> **v2.9 (최신)** — 전투 대사가 잘리던 문제의 남은 뿌리를 뽑았습니다(#83). 인라인 코드(이름·기체명·무기명)의
+> **v2.9.1 (최신)** — 최종화에서 카티아가 **같은 장면 안에서 존댓말과 반말을 번갈아** 하고 있었습니다(#86).
+> v2.9의 말투 정리 기준이 「일본어 원문이 평어인 턴만」 이었는데, 카티아는 원문에서 `～です` 와 평어를
+> 섞어 쓰는 인물이라 절반만 바뀐 것입니다. 기준을 **듣는 사람**으로 바꿔 52화 29줄을 다시 봤습니다.
+> 자세한 내용은 [docs/RELEASE_NOTES_v2.9.1.md](docs/RELEASE_NOTES_v2.9.1.md).
+>
+> **v2.9** — 전투 대사가 잘리던 문제의 남은 뿌리를 뽑았습니다(#83). 인라인 코드(이름·기체명·무기명)의
 > 실제 폭을 세어 **80개 항목을 다시 감았고**, 짤림 감사 기준도 일본어 원문 폭에서 **한글 기준**으로 바꿨습니다.
 > 44화 이후 카티아 말투 49턴과 복사돼 있던 대사(#73)도 고쳤습니다.
 > 자세한 내용은 [docs/RELEASE_NOTES_v2.9.md](docs/RELEASE_NOTES_v2.9.md).
@@ -29,6 +34,7 @@
 
 | 버전 | 내용 |
 |---|---|
+| [v2.9.1](docs/RELEASE_NOTES_v2.9.1.md) | 최종화 카티아·프리만 말투가 한 장면에서 갈리던 것 (이슈 #86) |
 | [v2.9](docs/RELEASE_NOTES_v2.9.md) | 전투 대사 잘림 남은 뿌리 · 복사된 대사 · 카티아 말투 (이슈 #70~#85) |
 | [v2.8](docs/RELEASE_NOTES_v2.8.md) | 화 제목 두 벌 통일 · 36~43화 말투·오타 (이슈 #53~#69) |
 | [v2.7.2](docs/RELEASE_NOTES_v2.7.2.md) | 35화 오타·말투 · 빠져 있던 호칭 (이슈 #51 #52) |
@@ -65,7 +71,7 @@ GBA 『슈퍼로봇대전 J』(Super Robot Taisen J, 2005)의 **게임 전반을
 3. [xdelta](https://github.com/jmacd/xdelta) 로 적용합니다(또는 xdelta UI 도구 사용):
 
    ```bash
-   xdelta -d -s "Super Robot Taisen J (Japan).gba" "Super.Robot.Taisen.J.Korean._v2.9.xdelta" "srwj_korean.gba"
+   xdelta -d -s "Super Robot Taisen J (Japan).gba" "Super.Robot.Taisen.J.Korean._v2.9.1.xdelta" "srwj_korean.gba"
    ```
 
 4. 생성된 `srwj_korean.gba` (한글 적용, 자동 확장으로 32MB) 를 mGBA·VBA 등 에뮬레이터나 플래시카트에서 실행합니다.
@@ -80,7 +86,7 @@ GBA 『슈퍼로봇대전 J』(Super Robot Taisen J, 2005)의 **게임 전반을
 
 저장소를 clone 하고 **원본 일본판 ROM 하나만** 준비하면 도구·번역 데이터·폰트·한글 이미지가
 전부 들어 있어 그대로 빌드됩니다. 빈 폴더에 clone 만 해서 돌렸을 때 배포판과 **바이트 단위까지
-동일한 ROM**(v2.9 MD5 `684d8793bacb6dabddb30e360a9c3c48`)이 나오는 것을 확인했습니다.
+동일한 ROM**(v2.9.1 MD5 `2a533e86d337322c28ee9dc01a6a1fe5`)이 나오는 것을 확인했습니다.
 
 ---
 
